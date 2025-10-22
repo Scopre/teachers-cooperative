@@ -1,0 +1,121 @@
+import React from 'react';
+import { Users, TrendingUp, Shield, ArrowRight } from 'lucide-react';
+
+export default function HomePage() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+      {/* Header */}
+      <header className="bg-white shadow-sm">
+        <div className="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+          <div className="flex items-center gap-2">
+            <Users className="w-8 h-8 text-indigo-600" />
+            <h1 className="text-2xl font-bold text-gray-800">Teachers Cooperative</h1>
+          </div>
+          <nav className="flex gap-4">
+            <a href="#login" className="px-4 py-2 text-indigo-600 hover:text-indigo-800">Login</a>
+            <a href="#register" className="px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700">Join Now</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <main className="max-w-6xl mx-auto px-4 py-16">
+        <div className="text-center mb-16">
+          <h2 className="text-5xl font-bold text-gray-900 mb-6">
+            Save Together, Grow Together
+          </h2>
+          <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+            A cooperative savings and loan platform designed exclusively for teachers. 
+            Build your financial future with flexible contributions and accessible loans.
+          </p>
+          <div className="flex gap-4 justify-center">
+            <a href="#register" className="px-8 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 flex items-center gap-2 text-lg">
+              Get Started <ArrowRight className="w-5 h-5" />
+            </a>
+            <a href="#how-it-works" className="px-8 py-3 bg-white text-indigo-600 rounded-lg hover:bg-gray-50 border-2 border-indigo-600 text-lg">
+              Learn More
+            </a>
+          </div>
+        </div>
+
+        {/* Features */}
+        <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+              <Users className="w-6 h-6 text-indigo-600" />
+            </div>
+            <h3 className="text-xl font-bold text-gray-900 mb-3">Flexible Savings</h3>
+            <p className="text-gray-600">
+              Contribute whenever you want, with no minimum amount. Build your savings at your own pace.
+            </p>
+          </div>
+
+          <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+              <TrendingUp className="w-6 h-6 text-green-600" />
+            </div>
+            <h3 className="text-xl font-bold text-gray-900 mb-3">Quick Loans</h3>
+            <p className="text-gray-600">
+              Access loans up to 2x your savings. Pay back with only 7% interest to support the cooperative.
+            </p>
+          </div>
+
+          <div className="bg-white p-8 rounded-xl shadow-lg">
+            <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+              <Shield className="w-6 h-6 text-purple-600" />
+            </div>
+            <h3 className="text-xl font-bold text-gray-900 mb-3">Credit Score</h3>
+            <p className="text-gray-600">
+              Build your credit score with consistent contributions and timely repayments. Track your progress.
+            </p>
+          </div>
+        </div>
+
+        {/* How It Works */}
+        <div id="how-it-works" className="bg-white rounded-xl shadow-lg p-12 mb-16">
+          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">How It Works</h2>
+          <div className="grid md:grid-cols-4 gap-6">
+            <div className="text-center">
+              <div className="w-16 h-16 bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+              <h4 className="font-bold text-gray-900 mb-2">Register</h4>
+              <p className="text-gray-600 text-sm">Create your account and join the cooperative family</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+              <h4 className="font-bold text-gray-900 mb-2">Contribute</h4>
+              <p className="text-gray-600 text-sm">Make deposits via bank transfer whenever you can</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+              <h4 className="font-bold text-gray-900 mb-2">Build Credit</h4>
+              <p className="text-gray-600 text-sm">Regular contributions improve your credit score</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-indigo-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+              <h4 className="font-bold text-gray-900 mb-2">Access Loans</h4>
+              <p className="text-gray-600 text-sm">Borrow up to double your savings when needed</p>
+            </div>
+          </div>
+        </div>
+
+        {/* CTA Section */}
+        <div className="bg-indigo-600 rounded-xl shadow-lg p-12 text-center text-white">
+          <h2 className="text-3xl font-bold mb-4">Ready to Join?</h2>
+          <p className="text-xl mb-8 opacity-90">
+            Start your financial journey with fellow teachers today
+          </p>
+          <a href="#register" className="inline-block px-8 py-3 bg-white text-indigo-600 rounded-lg hover:bg-gray-100 font-semibold text-lg">
+            Create Your Account
+          </a>
+        </div>
+      </main>
+
+      {/* Footer */}
+      <footer className="bg-white border-t border-gray-200 mt-16">
+        <div className="max-w-6xl mx-auto px-4 py-8 text-center text-gray-600">
+          <p>&copy; 2025 Teachers Cooperative. Building financial security together.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

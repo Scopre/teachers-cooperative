@@ -1,0 +1,8 @@
+{
+  "name": "teachers-cooperative",
+  "version": "1.0.0",
+  "description": "Teachers Cooperative Platform",
+  "dependencies": {
+    "google-spreadsheet": "^3.3.0"
+  }
+}
